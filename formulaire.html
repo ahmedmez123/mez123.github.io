@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="container">
+<div class="jumbotron box">
+<h1>Inscription</h1></form>
+<h2>Formulaire de Carnet</h2>
+
+<form id="formCarnet">
+
+    <!-- AGENCE -->
+    <label class="AG">Agence :</label>
+    <select id="agence">
+        <option value="">Sélectionnez une agence</option>
+    </select>
+
+    <!-- NOM PRENOM -->
+    <label class="NP">Nom & Prénom :</label>
+    <input type="text" id="nom" placeholder="NOM PRENOM">
+    
+    <!-- RÉFÉRENCE -->
+    <label class="ref">Référence de carnet :</label>
+    <input type="text" id="reference" placeholder="MAX 20 caractères">
+
+    <!-- COMPTE -->
+    <label class="cmp">Numéro de compte :</label>
+    <input type="text" id="compte" placeholder="Doit commencer par 0015">
+
+    <!-- PERSONNE MORALE -->
+    <label id="PM">Personne morale :</label>
+    <input type="checkbox" id="morale"> Oui
+    <br><br>
+    <!-- NIN -->
+    <div id="divNIN">
+        <label>NIN (18 chiffres) :</label>
+        <input type="text" id="nin" maxlength="18">
+    </div>
+
+    <!-- NIF -->
+    <div id="divNIF" class="hidden">
+        <label>NIF :</label>
+        <input type="text" id="nif">
+    </div>
+
+    <button id="btnSubmit" disabled>Envoyer</button>
+
+</form>
+
+</div><!-- form-check - booton radio -->
+</div><!--form  -->
+</div> <!--jumbotron box  -->
+</div> <!--container  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="./js/bootstrap.min.js"></script>
+<script src="./scripte.js"></script>
+</body>
+</html>

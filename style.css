@@ -1,0 +1,148 @@
+.box {
+  text-align: center;
+  background: linear-gradient(to right, rgb(255, 145, 1), rgb(204, 202, 202));
+  width: 500px;
+  margin-left: 30%;
+}
+/* #agence {
+  width: 300px;
+  height: 30px;
+  border-radius: 5px;
+  margin-top: 10px;
+  border: solid 0px;
+}
+.AG {
+  font-size: medium;
+  float: left;
+  margin-top: 15px;
+} */
+/* .NP { */
+/* font-weight: normal; */
+/* font-size: medium;
+  float: left;
+  margin-left: -65px;
+  margin-top: 25px;
+  font: bold;
+}
+#nom {
+  text-transform: uppercase;
+  height: 30px;
+  border-radius: 5px;
+  border: solid 0px;
+  margin-top: 20px;
+  width: 240px;
+  margin-bottom: 10px;
+}
+.ref {
+  font-size: medium;
+  margin-top: 20px;
+  float: left;
+}
+#reference {
+  height: 30px;
+  border-radius: 5px; */
+/* border: solid 1px; */
+/* margin-top: 20px;
+  width: 210px;
+}
+.PM {
+  font-size: medium;
+  margin: 10px;
+  float: left;
+  margin-top: 20px;
+}
+.cmp {
+  font-size: medium;
+  float: left;
+}
+#compte {
+  height: 30px;
+  border-radius: 5px;
+  border: solid 1px;
+  margin-top: 20px;
+}
+#morale {
+  text-align: center;
+  margin-top: 20px;
+}
+#PM {
+  float: left;
+  font-size: medium;
+  margin-top: 20px;
+} */
+/* ---------------------------------- */
+/* Agence */
+#agence {
+  width: 300px;
+  height: 30px;
+  border-radius: 5px;
+  margin-top: 10px;
+  border: solid 0px;
+}
+
+/* Garde la classe AG */
+.AG {
+  font-size: medium;
+  margin-top: 10px;
+}
+
+/* Nom et prénom */
+.NP {
+  font-size: medium;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Champ NOM */
+#nom {
+  text-transform: uppercase;
+  height: 30px;
+  border-radius: 5px;
+  border: solid 0px;
+  width: 240px;
+}
+
+/* Référence */
+.ref {
+  font-size: medium;
+  margin-top: 10px;
+}
+
+#reference {
+  height: 30px;
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  width: 205px;
+  border: solid 0px;
+}
+
+/* Personne Morale */
+.PM {
+  font-size: medium;
+}
+
+/* Champ compte */
+.cmp {
+  font-size: medium;
+  margin: 0px;
+  float: left;
+  margin-top: 5px;
+}
+
+#compte {
+  height: 30px;
+  border-radius: 5px;
+  border: solid 0px;
+  width: 220px;
+}
+
+/* Option PM */
+#morale {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#PM {
+  font-size: medium;
+}
